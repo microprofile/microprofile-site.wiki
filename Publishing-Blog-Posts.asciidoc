@@ -1,0 +1,32 @@
+Anyone with write access to https://github.com/microprofile/blog as the ability to create and publish blog posts.
+
+## Format
+
+All blog posts must be in asciidoc format.  See the http://asciidoctor.org/docs/asciidoc-writers-guide[Asciidoc Writers Guide] for a great library of well curated information on writing docs in Asciidoc, including syntax and tips.
+
+## Blog Title
+
+The blog title must use **h1** asciidoc syntax, which is `=` as in:
+
+----
+= Announcing MicroProfile 1.0
+
+Today we're announcing...
+----
+
+From there the rest of the headings should use **h2** or lower:
+
+----
+= Announcing MicroProfile 1.0
+
+Today we're announcing...
+
+== What's New?
+
+Everything!...
+----
+
+## Workflow
+
+All posts are published within one hour of reaching the https://github.com/microprofile/blog git repo.  Best approach is not to push to this repo directly and instead fork it and create a pull request.  Once the pull request has been reviewed by a few members of MicroProfile it can be published by merging the PR.
+
