@@ -30,3 +30,19 @@ Everything!...
 
 All posts are published within one hour of reaching the https://github.com/microprofile/blog git repo.  Best approach is not to push to this repo directly and instead fork it and create a pull request.  Once the pull request has been reviewed by a few members of MicroProfile it can be published by merging the PR.
 
+## Naming convention
+
+The general convention for blog posts is:
+
+----
+<yyyy>/<mm>/<title>.adoc
+----
+
+For example:
+
+ - https://github.com/microprofile/blog/blob/master/2016/09/microprofile-at-javaone.adoc
+
+This is a manual convention, so the needed directories must be created by hand.  Once the file is published, it will be available online at the same directory structure, but with no `.adoc` extension.  Using our above example:
+
+ - http://microprofile.io/blog/2016/09/microprofile-at-javaone
+
